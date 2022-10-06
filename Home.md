@@ -1,1 +1,5 @@
+# Welcome to the Anode Wiki!
+You can use the navigation bar on the right to find the page you're looking for.
+
+## Project Setup
 * [Value Proposition Canvas](https://github.com/baguspr/DECO3500/wiki/Value-Proposition-Canvas)
