@@ -2,5 +2,5 @@
 You can use the navigation bar on the right to find the page you're looking for.
 
 ## Project Setup
-* [Problem Space]
+* [Problem Space](https://github.com/baguspr/anode.github.io/wiki/Problem-Space)
 * [Value Proposition Canvas](https://github.com/baguspr/DECO3500/wiki/Value-Proposition-Canvas)
