@@ -2,15 +2,15 @@ According to the survey conducted by Pew research 71% of online daters find it e
 
 Here’s our finding :
 
-* From the Side of Both Relationship Initiator and Responder: The Importance of Look and Geographical Distance in Online Dating - Qi Zhang , Chee Wei Phang , Cheng Zhang.**
+* From the Side of Both Relationship Initiator and Responder: The Importance of Look and Geographical Distance in Online Dating - Qi Zhang , Chee Wei Phang , Cheng Zhang.
     
     This research talked about the matching hypothesis claims that people with similar levels of physical attractiveness are more likely to form a relationship. In addition, in the context of online dating, the initiator tends to send requests to people with a higher levels of physical attractiveness than them.
     
-* Understanding the role of faces in person perception: Increased reliance on facial appearance when judging sociability - Bastian Jaeger , Anthony M. Evans  , Mari¨elle Stel , Ilja van Beest**
+* Understanding the role of faces in person perception: Increased reliance on facial appearance when judging sociability - Bastian Jaeger , Anthony M. Evans  , Mari¨elle Stel , Ilja van Beest
     
     This research discussed people who believe that personality traits are reflected in facial cues. For example, a smiling person is seen as warm and trustworthy. Photographs are valued more when employers are looking for a sociable employee. In the online dating context, visual appearances play an important role in judging sociability.
     
-* “It’s all outward appearance-based attractions”: A qualitative study of body image among a sample of young gay and bisexual men"- Alvin Tran, Justin A. Kaplan, S. Bryn Austin, Kirsten Davison, Gilberto Lopez & Madina Agéno**
+* “It’s all outward appearance-based attractions”: A qualitative study of body image among a sample of young gay and bisexual men"- Alvin Tran, Justin A. Kaplan, S. Bryn Austin, Kirsten Davison, Gilberto Lopez & Madina Agéno
     
     This research discussed how mobile dating apps rely heavily on picture-sharing may result in body dissatisfaction via Objectification. The ideal male bodies are muscular and lean. Over half of the men in the participants, experienced at least one experience of racial/ethnic discrimination or body weight and shape discrimination on mobile dating apps.
     
