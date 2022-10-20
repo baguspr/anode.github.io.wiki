@@ -21,4 +21,4 @@ To reassure our findings from the academic research we also conduct several user
 *  Some users also mentioned that they often experienced swiping someone that seemed good or fine to him/her but turned out that after chatting for a while they often feel not connected to the match.
 *  The average chat with their matches only lasted for about a few days
 
-After this interview and the user research, we conclude that the root cause of the lack of compatibility is that people tend to **get biased with physical appearance shown on dating apps, thus they often focus first on physical appearance rather than the compatibility aspect while trying to date someone at first.
+After this interview and the user research, we conclude that the root cause of the lack of compatibility is that people tend to **get biased with physical appearance shown on dating apps, thus they often focus first on physical appearance rather than the compatibility aspect while trying to date someone at first.**
