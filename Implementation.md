@@ -1,0 +1,1 @@
+After finalising the high fidelity prototype, we try to implement the system into the code. The implementation is aimed to understanding regarding the experience in using our system. Here's the link [implementation](https://baguspr.github.io/anode.github.io/onboarding.html)
