@@ -4,5 +4,5 @@ You can use the navigation bar on the right to find the page you're looking for.
 ## Project Setup
 * [Problem Space](https://github.com/baguspr/anode.github.io/wiki/Problem-Space)
 * [Research Evaluation](https://github.com/baguspr/anode.github.io/wiki/Research-Evaluation)
-* [Requirement](https://github.com/baguspr/anode.github.io/wiki/Process)
+* [Process](https://github.com/baguspr/anode.github.io/wiki/Process)
 * [Value Proposition Canvas](https://github.com/baguspr/DECO3500/wiki/Value-Proposition-Canvas)
