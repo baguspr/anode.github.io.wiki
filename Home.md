@@ -7,5 +7,5 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Process](https://github.com/baguspr/anode.github.io/wiki/Process)
 * [Design](https://github.com/baguspr/anode.github.io/wiki/Design)
 * [Implementation](https://github.com/baguspr/anode.github.io/wiki/Implementation)
-* [Promotional Material] (https://github.com/baguspr/anode.github.io/wiki/Promotional-Material)
+* [Promotional Material](https://github.com/baguspr/anode.github.io/wiki/Promotional-Material)
 * [Value Proposition Canvas](https://github.com/baguspr/DECO3500/wiki/Value-Proposition-Canvas)
