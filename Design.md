@@ -10,7 +10,9 @@ We also conduct user testing to find whether there's a problem in our design
 
 
 Here's the feedback from the user testing :
-* some indicator to show the progress of the chat
+* a bit confusing when will the user know they can see the unblur picture maybe some indicator to show the progress towards the journey to reveal the face.
+
+so after that, we try to brainstorm some unique ideas for this issue. We finally come up with the idea of reducing the unblur effect in the person's profile picture as a way to help user learn that they're progressing to unblur the picture.
 
 Link to [wireframe](https://whimsical.com/deco3500-VdF4rdFZopc3RAq9WnV27q)
 Link to [prototype](https://www.figma.com/file/lTmwnIMVnhF1eGGkjUCPu2/Anode%3A-Dating-App)
