@@ -56,6 +56,7 @@ We also list the feature requirement for the system. Here's the requirement
 After creating the requirements for our application, we try to create a wireframe as the rough sketch of how our application should look like
 
 <img width="583" alt="196822804-ce179423-e5e0-41ec-9756-804e022bcbd3" src="https://user-images.githubusercontent.com/68915507/197093490-f1bcb6c5-fe55-40a5-a90f-e65069911eca.png">
+
 At this phase, we also use design framework 
 
 ## Design Framework
@@ -98,9 +99,9 @@ This app is called “Anode: Semi-Anonymous Dating App”. The face of this app 
 The motivation behind the development of this product is the physical discrimination that people face in dating apps. People tend to judge others based on how they look instead of their personalities and who they really are.
 
 # Contribution
-* Angelin : User research interview, web promotional material(content), conference poster(content), wiki page, code implementation
-* Bagus : prototyping, wireframe, documenting wiki page, code implementation, value proposition canvas, code implementation, persona
-* Hanifah : Prototyping, conference poster(layout), web promotional material, persona, web promotional material (layouting) ;
+* Angelin : User research interview, web promotional material(content), conference poster(content), wiki page, code implementation.
+* Bagus : prototyping, wireframe, documenting wiki page, code implementation, value proposition canvas, code implementation, persona, design framework
+* Hanifah : Prototyping, conference poster(layout), web promotional material, persona, web promotional material (layouting), code implementation.
 * Bryan : Academic research, code implementation
 * Gibran : code implementation, wiki page
 * Suhas : Kickstarter video, value proposition canvas
