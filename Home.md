@@ -51,11 +51,14 @@ We also list the feature requirement for the system. Here's the requirement
 * Blurred Image List - View the potential matches from the profile description and prompts without knowing the detailed image of the match since it’s blurred. 
 * Semi Anonymous Chat - Send text messages with their matches without knowing the face of each other. The user only can reveal the face when each user has interacted for a certain amount of time.
 
+[Detail feature requirement link](https://docs.google.com/document/d/1PT8XTWN4JtHl7Y2qmrsnLK1xkZ93URbLqCumyOqyKx0/edit)
 ## Design
-After creating the requirements for our application
+After creating the requirements for our application, we try to create a wireframe as the rough sketch of how our application should look like
 
+<img width="583" alt="196822804-ce179423-e5e0-41ec-9756-804e022bcbd3" src="https://user-images.githubusercontent.com/68915507/197093490-f1bcb6c5-fe55-40a5-a90f-e65069911eca.png">
+At this phase, we also use design framework 
 
-# Design Framework
+## Design Framework
 The design framework that was used was The Design For Location Dependence
 
 ![diagram](https://user-images.githubusercontent.com/59501623/197074438-025e600c-d61e-44d1-8a18-623c63d50538.png)
@@ -94,7 +97,13 @@ The tool needed from the users’ side is a mobile phone to access this app. As 
 This app is called “Anode: Semi-Anonymous Dating App”. The face of this app is an orange-colored app with a swipe feature based on a blurred picture and prompts. The language that is used in this 
 The motivation behind the development of this product is the physical discrimination that people face in dating apps. People tend to judge others based on how they look instead of their personalities and who they really are.
 
-
+# Contribution
+* Angelin : User research interview, web promotional material(content), conference poster(content), wiki page, code implementation
+* Bagus : prototyping, wireframe, documenting wiki page, code implementation, value proposition canvas, code implementation, persona
+* Hanifah : Prototyping, conference poster(layout), web promotional material, persona, web promotional material (layouting) ;
+* Bryan : Academic research, code implementation
+* Gibran : code implementation, wiki page
+* Suhas : Kickstarter video, value proposition canvas
 
 
 ## Project Setup
