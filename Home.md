@@ -24,12 +24,12 @@ A smiling person is seen as warm and trustworthy. Photographs are valued more wh
 * “It’s all outward appearance-based attractions”: A qualitative study of body image among a sample of young gay and bisexual men"- Alvin Tran, Justin A. Kaplan, S. Bryn Austin, Kirsten Davison, Gilberto Lopez & Madina Agéno
 The ideal male bodies are muscular and lean, according to their findings. Mobile dating apps rely heavily on picture-sharing which may result in body dissatisfaction via Objectification. Over half of the men in the participants experienced at least one experience of racial/ethnic discrimination or body figure discrimination.
 
-To reassure our findings from the academic research we also conduct several user interviews considering this problem. Here are our interview findings:
-* Users addressed they're not compatible with most of their matches despite their similar interests according to the tags.
+To reassure our findings from the academic research, we also conduct several user interviews considering this problem. Here are our interview findings:
+* Users addressed they're not compatible with most of their matches despite similar interests.
 <img width="359" alt="image" src="https://user-images.githubusercontent.com/68915507/197090648-d217660c-0d5e-4116-b44f-92f216201caa.png">
 
-*  Some users also mentioned they often match with someone who may fit them but after chatting for a while, they don't feel compatible with their match.
-*  The average chat with their matches only lasted for about a few days
+*  Some users mentioned they often match with someone who may fit them but after chatting for a while, they don't feel compatible with their match.
+*  The average chat with their matches only lasted about a few days
 <img width="414" alt="image" src="https://user-images.githubusercontent.com/68915507/197090721-9da53c8c-cb90-47c6-b2c9-b4d45ae07ecc.png">
 
 *  After this interview and the user research, we see **people tend to get biased by physical appearance shown on dating apps, thus they often focus first on physical appearance rather than the compatibility aspect while trying to date someone at first.** The success of long-term romantic compatibility is based on causal conditions involving personal characteristics as well as emergent from the interaction. (Dainton, 2011).
@@ -47,13 +47,11 @@ We also list the feature requirement for the system:
 * Blurred Image List - View potential matches from their profile information with a blurred image.
 * Semi-Anonymous Chat - Send text messages with their matches without knowing the face of each other and can only be revealed when they've interacted for a certain amount of time.
 
-[Detail feature requirement link](https://docs.google.com/document/d/1PT8XTWN4JtHl7Y2qmrsnLK1xkZ93URbLqCumyOqyKx0/edit)
+[Feature Requirements](https://docs.google.com/document/d/1PT8XTWN4JtHl7Y2qmrsnLK1xkZ93URbLqCumyOqyKx0/edit)
 ## Design
 After creating the requirements, we created a wireframe as the rough sketch of how our application should look like
 
 <img width="583" alt="196822804-ce179423-e5e0-41ec-9756-804e022bcbd3" src="https://user-images.githubusercontent.com/68915507/197093490-f1bcb6c5-fe55-40a5-a90f-e65069911eca.png">
-
-We used a design framework:
 
 ## Design Framework
 The design framework used was The Design For Location Dependence
@@ -70,7 +68,7 @@ Anode aims to provide people who are looking for a long-term relationship with a
 We hope the users of this app could find a long-term relationship that suits them, experience meaningful conversations with their matches, will face less physical discrimination, and are hoped to see a person more on their personality instead of what's on the surface.
 
 ## Inspiration
-The inspiration for this app comes from interviews where people stated they feel dating apps are bad because they make people judge others based on their physical features. 
+Interviews where people stated they feel dating apps are bad because they make people judge others based on their physical features inspired Anode. 
 
 ## Site
 Can be used for those who are looking for a relationship in the same city. It has to be nearby so the chances of users seeing each other in real life would be better. GPS tracking will be used to determine the users’ location and give them possible matches in the same city.
