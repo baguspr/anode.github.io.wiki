@@ -1,1 +1,0 @@
-Since mobile technology is increasingly getting popular these days, the usage of dating apps is also increasing due to their practicality. However, many online daters have a hard time finding compatible matches while looking for a match because people tend to judge someone based on his/her physical appearance, instead of learning about personal characteristics.
