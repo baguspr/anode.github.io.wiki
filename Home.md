@@ -14,7 +14,7 @@ Anode is a semi-anonymous dating platform where users find their potential long-
 ## Research Evaluation
 According to the survey conducted by Pew Research, 71% of online daters find it easy to find someone physically attractive, while 61% find someone who was looking for the same kind of relationship. We also try to evaluate existing research to support this problem through research evaluation
 
-Here’s our finding :
+Here’s our finding:
 
 * From the Side of Both Relationship Initiator and Responder: The Importance of Look and Geographical Distance in Online Dating - Qi Zhang, Chee Wei Phang, Cheng Zhang.
     
@@ -49,7 +49,7 @@ The target user for this application is someone who seeks a long-term relationsh
 
 We also list the feature requirement for the system. Here's the requirement
 * Blurred Image List - View the potential matches from the profile description and prompts without knowing the detailed image of the match since it’s blurred. 
-* Semi Anonymous Chat - Send text messages with their matches without knowing the face of each other. The user only can reveal the face when each user has interacted for a certain amount of time.
+* Semi-Anonymous Chat - Send text messages with their matches without knowing the face of each other. The user only can reveal the face when each user has interacted for a certain amount of time.
 
 [Detail feature requirement link](https://docs.google.com/document/d/1PT8XTWN4JtHl7Y2qmrsnLK1xkZ93URbLqCumyOqyKx0/edit)
 ## Design
@@ -57,7 +57,7 @@ After creating the requirements for our application, we try to create a wirefram
 
 <img width="583" alt="196822804-ce179423-e5e0-41ec-9756-804e022bcbd3" src="https://user-images.githubusercontent.com/68915507/197093490-f1bcb6c5-fe55-40a5-a90f-e65069911eca.png">
 
-At this phase, we also use design framework 
+In this phase, we also use a design framework:
 
 ## Design Framework
 The design framework that was used was The Design For Location Dependence
@@ -80,7 +80,7 @@ The inspiration for this app comes from our user interviews where people stated 
 This app could be used to look for those who are looking for a relationship as well who are in the same city. It has to be in the same city so that the chance the users would see each other in real life would be better. GPS tracking will be used to determine the users’ location and give them possible matches who are in the same city.
 
 ## People
-The target audience for this app is people who are looking for long-term relationships and who care a lot more regarding their potential partner’s personality. This app does not suit people who are looking for short-term relationships and hookups since it requires users to develop meaningful and continuous conversations first with their matches.
+The target audience for this app is people who are looking for long-term relationships and who care a lot more regarding their potential partner’s personality. This app does not suit people looking for short-term relationships and hookups since it requires users to develop meaningful and continuous conversations first with their matches.
 
 ## Resources
 The users of this app have to have a mobile phone  with internet access to access this app
@@ -89,23 +89,22 @@ The users of this app have to have a mobile phone  with internet access to acces
 The theme of this application is a swipe-based dating app where users swipe others based on the information and prompt that users provide on their profile for their potential matches to see.
 
 ## Trajectory
-Users sign up or log in to the app. Then, they swipe potential matches based on the prompts that the potential matches put on their profile. If they matched, they chat with each other and then see their profile picture unlocked once they have been chatting for quite some time.
+Users sign up or log in to the app. Then, they swipe potential matches based on the prompts that the potential matches put on their profile. If they match, they chat with each other and then see their profile picture unlocked once they have been chatting for quite some time.
 
 ## Tools
-The tool needed from the users’ side is a mobile phone to access this app. As from the developers side,
+The tool needed from the users’ side is a mobile phone to access this app. 
 
 ## Public Face
-This app is called “Anode: Semi-Anonymous Dating App”. The face of this app is an orange-colored app with a swipe feature based on a blurred picture and prompts. The language that is used in this 
+This app is called “Anode: Semi-Anonymous Dating App”. The face of this app is an orange-coloured app with a swipe feature based on a blurred picture and prompts. The language that is used in this 
 The motivation behind the development of this product is the physical discrimination that people face in dating apps. People tend to judge others based on how they look instead of their personalities and who they really are.
 
 # Contribution
-* Angelin : User research interview, web promotional material(content), conference poster(content), wiki page, code implementation.
-* Bagus : prototyping, wireframe, documenting wiki page, code implementation, value proposition canvas, code implementation, persona, design framework
-* Hanifah : Prototyping, conference poster(layout), web promotional material, persona, web promotional material (layouting), code implementation.
-* Bryan : Academic research, code implementation
-* Gibran : code implementation, wiki page
-* Suhas : Kickstarter video, value proposition canvas
-
+* Angelin: User research interview, web promotional material(content), conference poster(content), wiki page, code implementation.
+* Bagus: prototyping, wireframe, documenting wiki page, code implementation, value proposition canvas, code implementation, persona, design framework
+* Hanifah: Prototyping, conference poster(layout), web promotional material, persona, web promotional material (layout), code implementation.
+* Bryan: Academic research, code implementation
+* Gibran: code implementation, wiki page
+* Suhas: Kickstarter video, value proposition canvas
 
 ## Project Setup
 * [Problem Space](https://github.com/baguspr/anode.github.io/wiki/Problem-Space)
