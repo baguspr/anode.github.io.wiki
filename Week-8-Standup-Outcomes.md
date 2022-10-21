@@ -36,5 +36,7 @@ From this research, we conclude that the low satisfaction while interacting betw
 * majority of respondents state that the average chat only lasts a few days
 <img width="225" alt="image" src="https://user-images.githubusercontent.com/68915507/197117963-1bb0795d-db2c-4901-94ae-6fb35aa66463.png">
 
-
+After that, we come up with requirements for the dating app's feature
+1. **Blurred Image List** - to view potential match from the profile description and prompts without knowing the detailed image of the match since it’s blurred. This feature is aimed to prevent physical judgement as it is mentioned from the interview findings that physical apperance affect someone’s interest. Therefore this feature highlights profile description and prompts since it represents someone’s characteristics.
+2. **Semi Anonymous Chat** - to send text message with match without knowing the face of each other. The user only can reveal the face when the each user has interacted for certain amount of time, because according to the interview average chats only last few days which is not quite enough to enhance compatibility between two individuals.
 
