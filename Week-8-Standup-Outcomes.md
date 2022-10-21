@@ -40,3 +40,4 @@ After that, we come up with requirements for the dating app's feature
 1. **Blurred Image List** - to view potential match from the profile description and prompts without knowing the detailed image of the match since it’s blurred. This feature is aimed to prevent physical judgement as it is mentioned from the interview findings that physical apperance affect someone’s interest. Therefore this feature highlights profile description and prompts since it represents someone’s characteristics.
 2. **Semi Anonymous Chat** - to send text message with match without knowing the face of each other. The user only can reveal the face when the each user has interacted for certain amount of time, because according to the interview average chats only last few days which is not quite enough to enhance compatibility between two individuals.
 
+Detail of the requirements : 
