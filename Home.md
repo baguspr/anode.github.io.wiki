@@ -1,17 +1,17 @@
-## Promotional Material
+# Promotional Material
 * [Promotional Material](https://github.com/baguspr/anode.github.io/wiki/Promotional-Material)
 * [Conference Poster](https://github.com/baguspr/anode.github.io/wiki/Promotional-Material)
 * [High-Fidelity Prototype](https://www.figma.com/file/lTmwnIMVnhF1eGGkjUCPu2/Anode%3A-Dating-App?node-id=0%3A1)
 * [Demonstration Web](https://baguspr.github.io/anode.github.io/onboarding.html)
 
-## Summary
-# Problem Statement
+# Summary
+## Problem Statement
 Since mobile technology is increasingly getting popular these days, the usage of dating apps is also increasing due to their practicality. However, many online daters have a hard time finding compatible matches while looking for a match because people tend to judge someone based on his/her physical appearance, instead of learning about personal characteristics.
 
 Anode is a semi-anonymous dating platform where users find their potential long-term romantic partner through swiping activity. The thing that differentiates this platform from any other apps is that the pictures are blurred; making users focused more on the others’ personalities instead of just their physical appearance
 
-## Process
-# Research Evaluation
+# Process
+## Research Evaluation
 According to the survey conducted by Pew Research, 71% of online daters find it easy to find someone physically attractive, while 61% find someone who was looking for the same kind of relationship. We also try to evaluate existing research to support this problem through research evaluation
 
 Here’s our finding :
