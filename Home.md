@@ -94,7 +94,7 @@ This app is called “Anode: Semi-Anonymous Dating App”. The face of this app 
 * Bagus: Prototyping, wireframe, documenting wiki page, code implementation, value proposition canvas, code, persona, design framework
 * Hanifah: Prototyping, wireframe, conference poster(layout), web promotional material, persona, web promotional material (layout), code 
 * Bryan: Academic research, code 
-* Gibran: Research for existing dating app, compatibility, product vision, product strategy, and roadmap, code for chatting and image blur page, wiki and poster content 
+* Gibran: Research for existing dating app, compatibility, product vision, product strategy, and roadmap, code for chatting and image blur page, wiki and poster content, user interviews
 * Suhas: Kickstarter video, value proposition canvas, initial concepts medium fidelity prototyping, User stories, User interviews, ideation and research on changing problem space after feedback from standups. 
 
 ## Project Setup
