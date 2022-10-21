@@ -96,12 +96,3 @@ This app is called “Anode: Semi-Anonymous Dating App”. The face of this app 
 * Bryan: Academic research, code 
 * Gibran: Research for existing dating app, compatibility, product vision, product strategy, and roadmap, code for chatting and image blur page, wiki and poster content, user interviews
 * Suhas: Kickstarter video, value proposition canvas, initial concepts medium fidelity prototyping, User stories, User interviews, ideation and research on changing problem space after feedback from standups. 
-
-## Project Setup
-* [Problem Space](https://github.com/baguspr/anode.github.io/wiki/Problem-Space)
-* [Research Evaluation](https://github.com/baguspr/anode.github.io/wiki/Research-Evaluation)
-* [Process](https://github.com/baguspr/anode.github.io/wiki/Process)
-* [Design](https://github.com/baguspr/anode.github.io/wiki/Design)
-* [Implementation](https://github.com/baguspr/anode.github.io/wiki/Implementation)
-* [Promotional Material](https://github.com/baguspr/anode.github.io/wiki/Promotional-Material)
-* [Value Proposition Canvas](https://github.com/baguspr/DECO3500/wiki/Value-Proposition-Canvas)
