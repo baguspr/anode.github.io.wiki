@@ -61,10 +61,10 @@ The design framework used was The Design For Location Dependence
 ![diagram](https://user-images.githubusercontent.com/59501623/197074438-025e600c-d61e-44d1-8a18-623c63d50538.png)
 
 ## Motivation
-The motivation behind the development of this product is the physical discrimination people face in dating apps. People tend to judge others based on how they look instead of their personalities.
+The physical discrimination people face in dating apps motivates the creation of Anode. People tend to judge others based on how they look instead of their personalities.
 
 ## Aim
-The aim of this app is to provide people who are looking for a long-term relationship with a platform that provides them with a service where they could find their partner through personality. The last goal is to engage users more in creating meaningful and interesting conversations with each other.
+Anode aims to provide people who are looking for a long-term relationship with a platform that provides them with a service where they could find their partner through personality. The last goal is to engage users more in creating meaningful and interesting conversations with each other.
 
 ## Outcome
 We hope the users of this app could find a long-term relationship that suits them, experience meaningful conversations with their matches, will face less physical discrimination, and are hoped to see a person more on their personality instead of what's on the surface.
@@ -73,19 +73,19 @@ We hope the users of this app could find a long-term relationship that suits the
 The inspiration for this app comes from interviews where people stated they feel dating apps are bad because they make people judge others based on their physical features. 
 
 ## Site
-This app could be used to look for those who are looking for a relationship in the same city. It has to be nearby so the chances of users seeing each other in real life would be better. GPS tracking will be used to determine the users’ location and give them possible matches in the same city.
+Can be used for those who are looking for a relationship in the same city. It has to be nearby so the chances of users seeing each other in real life would be better. GPS tracking will be used to determine the users’ location and give them possible matches in the same city.
 
 ## People
-The app is aimed at people who are looking for long-term relationships and cares a lot about their potential partner's personality. It requires users to develop meaningful and continuous conversations first with their matches.
+Aimed at people who are looking for long-term relationships and care a lot about their potential partner's personality. It requires users to develop meaningful and continuous conversations first with their matches.
 
 ## Resources
 The users of this app have to have a mobile phone with internet access to access this app.
 
 ## Theme
-The theme of this application is a swipe-based dating app matched according to information and prompts that users provide on their profile for their potential matches to see.
+A swipe-based dating app matched according to information and prompts that users provide on their profile for their potential matches to see.
 
 ## Trajectory
-Users sign up or log in to the app. Then, they swipe potential matches based on the prompts the potential matches put on their profile. If they match, they chat with each other and unlock their match's picture once they've been chatting for quite some time.
+Users sign up or log in to the app. Then, they swipe potential matches based on the prompts people put on their profiles. If they match, they chat with each other and unlock their match's pictures once they've been chatting for quite some time.
 
 ## Tools
 The tool needed from the users’ side is a mobile phone to access this app. 
