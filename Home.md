@@ -26,8 +26,6 @@ The ideal male bodies are muscular and lean, according to their findings. Mobile
 
 To reassure our findings from the academic research, we also conduct several user interviews considering this problem. Here are our interview findings:
 * Users addressed they're not compatible with most of their matches despite similar interests.
-<img width="359" alt="image" src="https://user-images.githubusercontent.com/68915507/197090648-d217660c-0d5e-4116-b44f-92f216201caa.png">
-
 *  Some users mentioned they often match with someone who may fit them but after chatting for a while, they don't feel compatible with their match.
 *  The average chat with their matches only lasted about a few days
 <img width="414" alt="image" src="https://user-images.githubusercontent.com/68915507/197090721-9da53c8c-cb90-47c6-b2c9-b4d45ae07ecc.png">
