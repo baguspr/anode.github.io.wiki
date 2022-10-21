@@ -37,7 +37,7 @@ After gathering insights from the research phase, we visualized the target user 
 
 <img width="569" alt="image" src="https://user-images.githubusercontent.com/68915507/197092026-bcf0dd8e-04cb-4bb1-8051-c4dce2ed70a1.png">
 
-The target user for this application are people who seek a long-term relationship with a compatible partner. We created a value proposition canvas to help us evaluate existing dating apps and develop a new one.
+The target user for this application are people who seek a long-term relationship with a compatible partner. We created a value proposition canvas to help us develop a new dating app.
 
 <img width="2094" alt="196202365-20866618-f609-4b7d-8035-264e52a130c8" src="https://user-images.githubusercontent.com/68915507/197092447-01e831ad-a9b6-430c-b4f8-7956b0aab705.png">
 
@@ -45,11 +45,11 @@ We also list the feature requirement for the system:
 * Blurred Image List - View potential matches from their profile information with a blurred image.
 * Semi-Anonymous Chat - Send text messages with their matches without knowing the face of each other and can only be revealed when they've interacted for a certain amount of time.
 
-[Feature Requirements](https://docs.google.com/document/d/1PT8XTWN4JtHl7Y2qmrsnLK1xkZ93URbLqCumyOqyKx0/edit)
 ## Design
 After creating the requirements, we created a wireframe as the rough sketch of how our application should look like
 
 <img width="583" alt="196822804-ce179423-e5e0-41ec-9756-804e022bcbd3" src="https://user-images.githubusercontent.com/68915507/197093490-f1bcb6c5-fe55-40a5-a90f-e65069911eca.png">
+
 
 ## Design Framework
 The design framework used was The Design For Location Dependence
