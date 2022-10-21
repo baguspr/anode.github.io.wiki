@@ -13,5 +13,12 @@ In this week, we conduct research through interview and also academic research e
 * The ideal male bodies are muscular and lean. There are significant levels of body dissatisfaction among gay and bisexual men. Gay men experience more dissatisfaction with specific body parts, like waist and arm size. Online dating apps became potential sources of body shaming, racism, and colorism. Gay and bisexual men have significantly higher prevalence eating disorders than heterosexual men as they strive to have the ideal men body. Minority Stress Model suggests that gay and bisexual men exposed to stressers (minority stressors of internalized homophobia, stigma, and experiences of discrimination) report higher body dissatisfaction. Objectification Theory suggests that they become preoccupied with how their bodies look as opposed to how they function, promoting body shame and disorder eating behaviours. Mobile dating apps rely heavily on picture-sharing may result in body dissatisfaction via Objectification. From research results, nearly all then men desire to change their body weight and shape. Over half of the men in the participants, experienced at least one experience of racial/ethnic discrimination or body weight and shape discrimination on mobile dating apps.
 
 
+### User Interview
+We also conduct interview as a way to validate our findings from the academic research. 
+Here's the summary of the important highlights from the interview:
+* Majority people use Bumble 
+<img width="470" alt="image" src="https://user-images.githubusercontent.com/68915507/197112122-f2cb3f3e-73c7-493b-a369-8bc571e575a2.png">
+
+<img width="359" alt="image" src="https://user-images.githubusercontent.com/68915507/197090648-d217660c-0d5e-4116-b44f-92f216201caa.png">
 
 
