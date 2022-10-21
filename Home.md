@@ -34,8 +34,20 @@ To reassure our findings from the academic research we also conduct several user
 *  Some users also mentioned that they often experienced swiping someone that seemed good or fine to him/her but turned out that after chatting for a while they often feel not connected to the match.
 *  The average chat with their matches only lasted for about a few days
 <img width="414" alt="image" src="https://user-images.githubusercontent.com/68915507/197090721-9da53c8c-cb90-47c6-b2c9-b4d45ae07ecc.png">
-
+* 
 After this interview and the user research, we conclude that the root cause of the lack of compatibility is that people tend to **get biased with physical appearance shown on dating apps, thus they often focus first on physical appearance rather than the compatibility aspect while trying to date someone at first.** However, the critical success of long-term romantic compatibility is based on causal conditions which involve personal characteristics as well as emergent from interaction (Dainton, 2011).
+
+## Requirements
+After gathering insights from the research phase, we try to visualize the target user for our system by creating personas
+<img width="569" alt="image" src="https://user-images.githubusercontent.com/68915507/197092026-bcf0dd8e-04cb-4bb1-8051-c4dce2ed70a1.png">
+The target user for this application is someone who seeks a long-term relationship and looking for compatible partner. We also created value proposition canvas to help us evaluate the existing dating apps and develop new one.
+<img width="2094" alt="196202365-20866618-f609-4b7d-8035-264e52a130c8" src="https://user-images.githubusercontent.com/68915507/197092447-01e831ad-a9b6-430c-b4f8-7956b0aab705.png">
+We also list the feature requirement for the system. Here's the requirement
+* Blurred Image List - View the potential matches from the profile description and prompts without knowing the detailed image of the match since it’s blurred. 
+* Semi Anonymous Chat - Send text messages with their matches without knowing the face of each other. The user only can reveal the face when each user has interacted for a certain amount of time.
+
+## Design
+After creating the requirements for our application
 
 
 # Design Framework
