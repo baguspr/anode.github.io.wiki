@@ -1,6 +1,6 @@
 # Week 10
 
-In this week, we try to conceptualise our insight into the wireframe.
+This week, we conceptualized our insight into the wireframe.
 <img width="583" alt="Screen Shot 2022-10-19 at 10 56 39 pm" src="https://user-images.githubusercontent.com/68915507/196822804-ce179423-e5e0-41ec-9756-804e022bcbd3.png">
 
 During our process of designing the prototype, we use the design framework as a guide to developing the idea for the prototype
@@ -15,13 +15,13 @@ We also conduct user testing to find whether there's a problem in our design
 
 
 Insight : 
-* the interface is user-friendly and easy to navigate (quite similar to most of the dating app, so it's not confusing)
-* the dating concept is quite unique because it gives mysterious feeling while chatting  
+* The interface is user-friendly and easy to navigate (quite similar to most dating apps, so it's not confusing)
+* The dating concept is quite unique because it gives a mysterious feeling while chatting  
 
 Here's the feedback from the user testing :
 * A bit confusing when will the user knows they can see the unblur picture, maybe some indicator to show the progress towards the journey to reveal the face will be good.
 
-After that, we try to brainstorm some unique ideas for this issue. We finally come up with the idea of reducing the unblur effect in the person's profile picture as a way to help users learn that they're progressing to unblur the picture. We also add some modal page as a indicator suppose both user has reached the point they can see unblur picture
+After that, we try to brainstorm some unique ideas for this issue. We finally come up with the idea of reducing the unblur effect in the person's profile picture as a way to help users learn that they're progressing to unblur the picture. We also add some modal page as an indicator suppose both users has reached the point they can see unblur picture
 
 Link to [wireframe](https://whimsical.com/deco3500-VdF4rdFZopc3RAq9WnV27q)
 Link to [prototype](https://www.figma.com/file/lTmwnIMVnhF1eGGkjUCPu2/Anode%3A-Dating-App)
