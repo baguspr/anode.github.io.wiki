@@ -8,7 +8,7 @@
 ## Problem Statement
 Dating apps are becoming increasingly popular due to their practicality. However, many online daters have a hard time finding compatible matches. People tend to judge someone based on physical appearance instead of learning about their personality.
 
-Anode is a semi-anonymous dating platform where users find their potential long-term romantic partner through swiping activity. The thing that differentiates this platform from other apps is the pictures are blurred making users focus more on the others' personalities instead of just their physical appearance.
+Anode is a semi-anonymous dating platform where users find their potential long-term romantic partner through swiping activity. The thing that differentiates this platform from other apps is the pictures are blurred making users focus more on the others' personalities instead of their physical appearances.
 
 # Process
 ## Research Evaluation
@@ -16,13 +16,13 @@ According to the survey conducted by Pew Research, 71% of online daters find it 
 
 Our findings:
 * From the Side of Both Relationship Initiator and Responder: The Importance of Look and Geographical Distance in Online Dating - Qi Zhang, Chee Wei Phang, Cheng Zhang.
-According to research, people with similar levels of physical attractiveness are more likely to form a relationship. In the context of online dating, the initiator tends to send requests to people with higher levels of attractiveness than them.
+According to research, people with similar levels of physical attractiveness are more likely to form a relationship. In the online dating context, the initiator tends to send likes to people with higher levels of attractiveness than them.
     
 * Understanding the role of faces in person perception: Increased reliance on facial appearance when judging sociability - Bastian Jaeger, Anthony M. Evans, Mariëlle Stel, Ilja van Beest
 A smiling person is seen as warm and trustworthy. Photographs are valued more when employers are looking for a sociable employee. In the online dating context, visual appearances play an important role in judging sociability. Research has shown that people believe personality traits are reflected in facial cues.
     
 * “It’s all outward appearance-based attractions”: A qualitative study of body image among a sample of young gay and bisexual men"- Alvin Tran, Justin A. Kaplan, S. Bryn Austin, Kirsten Davison, Gilberto Lopez & Madina Agéno
-The ideal male bodies are muscular and lean, according to their findings. Mobile dating apps rely heavily on picture-sharing which may result in body dissatisfaction via Objectification. Over half of the men in the participants experienced at least one experience of racial/ethnic discrimination or body weight and shape discrimination.
+The ideal male bodies are muscular and lean, according to their findings. Mobile dating apps rely heavily on picture-sharing which may result in body dissatisfaction via Objectification. Over half of the men in the participants experienced at least one experience of racial/ethnic discrimination or body figure discrimination.
 
 To reassure our findings from the academic research we also conduct several user interviews considering this problem. Here are our interview findings:
 * Users addressed they're not compatible with most of their matches despite their similar interests according to the tags.
@@ -43,17 +43,17 @@ The target user for this application are people who seek a long-term relationshi
 
 <img width="2094" alt="196202365-20866618-f609-4b7d-8035-264e52a130c8" src="https://user-images.githubusercontent.com/68915507/197092447-01e831ad-a9b6-430c-b4f8-7956b0aab705.png">
 
-We also list the feature requirement for the system. Here's the requirement
+We also list the feature requirement for the system:
 * Blurred Image List - View potential matches from their profile information with a blurred image.
 * Semi-Anonymous Chat - Send text messages with their matches without knowing the face of each other and can only be revealed when they've interacted for a certain amount of time.
 
 [Detail feature requirement link](https://docs.google.com/document/d/1PT8XTWN4JtHl7Y2qmrsnLK1xkZ93URbLqCumyOqyKx0/edit)
 ## Design
-After creating the requirements for our application, we created a wireframe as the rough sketch of how our application should look like
+After creating the requirements, we created a wireframe as the rough sketch of how our application should look like
 
 <img width="583" alt="196822804-ce179423-e5e0-41ec-9756-804e022bcbd3" src="https://user-images.githubusercontent.com/68915507/197093490-f1bcb6c5-fe55-40a5-a90f-e65069911eca.png">
 
-In this phase, we used a design framework:
+We used a design framework:
 
 ## Design Framework
 The design framework used was The Design For Location Dependence
@@ -76,7 +76,7 @@ The inspiration for this app comes from interviews where people stated they feel
 This app could be used to look for those who are looking for a relationship in the same city. It has to be nearby so the chances of users seeing each other in real life would be better. GPS tracking will be used to determine the users’ location and give them possible matches in the same city.
 
 ## People
-The target audience for this app is people who are looking for long-term relationships and cares a lot regarding their potential partner’s personality. This app doesn't suit people looking for short-term relationships since it requires users to develop meaningful and continuous conversations first with their matches.
+The app is aimed at people who are looking for long-term relationships and cares a lot about their potential partner's personality. It requires users to develop meaningful and continuous conversations first with their matches.
 
 ## Resources
 The users of this app have to have a mobile phone with internet access to access this app.
@@ -92,8 +92,6 @@ The tool needed from the users’ side is a mobile phone to access this app.
 
 ## Public Face
 This app is called “Anode: Semi-Anonymous Dating App”. The face of this app is an orange-coloured app with a swipe feature based on a blurred picture and prompts. 
-
-The motivation behind the development of this product is the physical discrimination people face in dating apps. People tend to judge others based on how they look instead of their personalities and who they are.
 
 # Contribution
 * Angelin: User research interview, web promotional material(content), conference poster(content), wiki page, code
