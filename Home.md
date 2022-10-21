@@ -99,7 +99,7 @@ This app is called “Anode: Semi-Anonymous Dating App”. The face of this app 
 * Hanifah: Prototyping, wireframe, conference poster(layout), web promotional material, persona, web promotional material (layout), code 
 * Bryan: Academic research, code 
 * Gibran: Code, wiki
-* Suhas: Kickstarter video, value proposition canvas
+* Suhas: Kickstarter video, value proposition canvas, initial concepts medium fidelity prototyping, User stories, User interviews, ideation and research on changing problem space after feedback from standups. 
 
 ## Project Setup
 * [Problem Space](https://github.com/baguspr/anode.github.io/wiki/Problem-Space)
