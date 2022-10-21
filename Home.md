@@ -29,10 +29,11 @@ This research discussed people who believe that personality traits are reflected
 This research discussed how mobile dating apps rely heavily on picture-sharing may result in body dissatisfaction via Objectification. The ideal male bodies are muscular and lean. Over half of the men in the participants experienced at least one experience of racial/ethnic discrimination or body weight and shape discrimination on mobile dating apps. 
 
 To reassure our findings from the academic research we also conduct several user interviews considering this problem. Here are our interview findings:
-
 * Users addressed that they found not compatible with most of the people they are matched with even though they have similar interests according to the tags.
+<img width="359" alt="image" src="https://user-images.githubusercontent.com/68915507/197090648-d217660c-0d5e-4116-b44f-92f216201caa.png">
 *  Some users also mentioned that they often experienced swiping someone that seemed good or fine to him/her but turned out that after chatting for a while they often feel not connected to the match.
 *  The average chat with their matches only lasted for about a few days
+<img width="414" alt="image" src="https://user-images.githubusercontent.com/68915507/197090721-9da53c8c-cb90-47c6-b2c9-b4d45ae07ecc.png">
 
 After this interview and the user research, we conclude that the root cause of the lack of compatibility is that people tend to **get biased with physical appearance shown on dating apps, thus they often focus first on physical appearance rather than the compatibility aspect while trying to date someone at first.** However, the critical success of long-term romantic compatibility is based on causal conditions which involve personal characteristics as well as emergent from interaction (Dainton, 2011).
 
