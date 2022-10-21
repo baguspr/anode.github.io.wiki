@@ -40,9 +40,13 @@ To reassure our findings from the academic research we also conduct several user
 
 ## Requirements
 After gathering insights from the research phase, we try to visualize the target user for our system by creating personas
+
 <img width="569" alt="image" src="https://user-images.githubusercontent.com/68915507/197092026-bcf0dd8e-04cb-4bb1-8051-c4dce2ed70a1.png">
+
 The target user for this application is someone who seeks a long-term relationship and looking for compatible partner. We also created value proposition canvas to help us evaluate the existing dating apps and develop new one.
+
 <img width="2094" alt="196202365-20866618-f609-4b7d-8035-264e52a130c8" src="https://user-images.githubusercontent.com/68915507/197092447-01e831ad-a9b6-430c-b4f8-7956b0aab705.png">
+
 We also list the feature requirement for the system. Here's the requirement
 * Blurred Image List - View the potential matches from the profile description and prompts without knowing the detailed image of the match since it’s blurred. 
 * Semi Anonymous Chat - Send text messages with their matches without knowing the face of each other. The user only can reveal the face when each user has interacted for a certain amount of time.
